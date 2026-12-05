@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">PulseHUD</string>
+    <string name="tile_pulse">PulseHUD</string>
+    <string name="tile_move">Move pill</string>
+</resources>
